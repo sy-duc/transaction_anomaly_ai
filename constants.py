@@ -1,0 +1,5 @@
+INPUT_DIM = 29
+BATCH_SIZE = 256
+LR = 1e-3
+EPOCHS = 10
+DEVICE = "cpu"
